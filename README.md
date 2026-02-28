@@ -1,0 +1,2 @@
+# Buyscript
+Scriptfree
